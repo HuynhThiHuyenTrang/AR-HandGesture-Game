@@ -1,0 +1,12 @@
+# ninja log v5
+113	1524	8176464839000536	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	76fb736b66e00dea
+1526	3956	8176464863390315	D:/CNM/ARMonsterHunter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6jf3vs1a/obj/arm64-v8a/libswappywrapper.so	3203318cd61e3f31
+49	6798	8176464890846372	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	51fe146a5fb3d127
+36	6807	8176464890871640	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	6e08fdeea338074a
+24	6920	8176464892335356	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	479b70684df577d9
+99	6961	8176464892662007	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	361a5bd56d328937
+2	7157	8176464894513393	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	3e875920fb96565b
+64	7617	8176464899185646	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	60f8962518a4663b
+13	7984	8176464902258903	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	cd13cec0ee917609
+76	8181	8176464904530026	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	82359db72db06042
+8181	8864	8176464912112458	D:/CNM/ARMonsterHunter/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6jf3vs1a/obj/arm64-v8a/libgame.so	eeea8576835e0e75
